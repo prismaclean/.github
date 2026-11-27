@@ -14,7 +14,8 @@ We focus on making vehicles look their absolute best through careful cleaning, d
 - 🧼 Interior deep cleaning
 - 💺 Upholstery & carpet cleaning
 - 💎 Full interior and exterior detailing
-- 💎 Our Mission
+
+## 💎 Our Mission
 
 To provide quality automotive cleaning with attention to every detail.
 
