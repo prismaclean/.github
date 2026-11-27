@@ -29,7 +29,7 @@ Affordable detailing solutions
 
 ## 📍 Location
 
-Belgium 🇧🇪
+- Belgium (Current)
 
 ## 📞 Contact
 
